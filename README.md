@@ -7,24 +7,24 @@
 
 # Hi, I'm Gabriel Duarte Guerra
 
-**Full Stack & Security Engineer** — Brazil. I build production web platforms by day and tear things apart at the firmware / kernel level by night. Computer Science student, long-time Linux user, and contracted vulnerability researcher with 5+ CVEs published.
+**Full Stack & Security Engineer** : Brazil. I build production web platforms by day and tear things apart at the firmware / kernel level by night. Computer Science student, long-time Linux user, and contracted vulnerability researcher with 5+ CVEs published.
 
 <h3> 🧠 &nbsp;What I actually do </h3>
 
-- **Full stack engineering** — shipping production web platforms, real-time systems, and enterprise integrations across modern JS and backend stacks.
-- **Offensive security research & responsible disclosure** — auditing software for vulnerabilities and reporting them through coordinated disclosure.
-- **Reverse engineering at hardware & firmware level** — tearing apart binaries, proprietary device protocols, and low-level anti-tamper/DRM stacks.
-- **Low-level & systems work** — C/C++, Rust, and Assembly on Linux, kernel internals, and embedded targets.
+- **Full stack engineering** : shipping production web platforms, real-time systems, and enterprise integrations across modern JS and backend stacks.
+- **Offensive security research & responsible disclosure** : auditing software for vulnerabilities and reporting them through coordinated disclosure.
+- **Reverse engineering at hardware & firmware level** : tearing apart binaries, proprietary device protocols, and low-level anti-tamper/DRM stacks.
+- **Low-level & systems work** : C/C++, Rust, and Assembly on Linux, kernel internals, and embedded targets.
 
 <h3> ❤️ &nbsp;Tech </h3>
 
-- **Languages** — Rust · C / C++ · Go · Python · TypeScript / JavaScript · Assembly · C# · Java · PHP · Bash
-- **Web / Backend** — React · Angular · Vue · Next.js · Node.js · Bun · PostgreSQL · MySQL · MSSQL · MongoDB · Supabase · Firebase
-- **Cloud / Infra** — Google Cloud (BigQuery, Secret Manager) · Docker · Kubernetes · Nginx · Minio
-- **Security & RE** — IDA Pro (+ processor module dev) · x64dbg · GDB · Valgrind · APK Tool · JadX · UEFI / hypervisor analysis · JWT / OAuth auditing · multi-tenant isolation · GraphQL security
-- **Embedded / Low-Level** — Linux kernel internals · USB HID · BLE · Modbus TCP/IP · Arduino · Microcontroller & SoC firmware
-- **Linux** — Arch (daily driver) · Debian · Ubuntu · Kali · Fedora · NeoVim · shell scripting
-- **Spoken Languages**  Portuguese (native) · English (fluent) · Spanish (proficient) · Italian (basic) · Russian (learning)
+- **Languages** : Rust · C / C++ · Go · Python · TypeScript / JavaScript · Assembly · C# · Java · PHP · Bash
+- **Web / Backend** : React · Angular · Vue · Next.js · Node.js · Bun · PostgreSQL · MySQL · MSSQL · MongoDB · Supabase · Firebase
+- **Cloud / Infra** : Google Cloud (BigQuery, Secret Manager) · Docker · Kubernetes · Nginx · Minio
+- **Security & RE** : IDA Pro (+ processor module dev) · x64dbg · GDB · Valgrind · APK Tool · JadX · UEFI / hypervisor analysis · JWT / OAuth auditing · multi-tenant isolation · GraphQL security
+- **Embedded / Low-Level** : Linux kernel internals · USB HID · BLE · Modbus TCP/IP · Arduino · Microcontroller & SoC firmware
+- **Linux** : Arch (daily driver) · Debian · Ubuntu · Kali · Fedora · NeoVim · shell scripting
+- **Spoken Languages** : Portuguese (native) · English (fluent) · Spanish (proficient) · Italian (basic) · Russian (learning)
 
 <h3> 🌎 &nbsp;You can find me on: </h3>
 
