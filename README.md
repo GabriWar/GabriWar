@@ -24,7 +24,7 @@
 - **Security & RE** — IDA Pro (+ processor module dev) · x64dbg · GDB · Valgrind · APK Tool · JadX · UEFI / hypervisor analysis · JWT / OAuth auditing · multi-tenant isolation · GraphQL security
 - **Embedded / Low-Level** — Linux kernel internals · USB HID · BLE · Modbus TCP/IP · Arduino · Microcontroller & SoC firmware
 - **Linux** — Arch (daily driver) · Debian · Ubuntu · Kali · Fedora · NeoVim · shell scripting
-Portuguese (native) · English (fluent) · Spanish (proficient) · Italian (basic) · Russian (learning)
+- **Spoken Languages**  Portuguese (native) · English (fluent) · Spanish (proficient) · Italian (basic) · Russian (learning)
 
 <h3> 🌎 &nbsp;You can find me on: </h3>
 
